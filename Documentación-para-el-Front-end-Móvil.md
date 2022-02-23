@@ -1,5 +1,5 @@
 # Título
 ## Subtítulo
-### Esto what?
+### Sección
 
 Texto de ejemplo
